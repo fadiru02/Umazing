@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umamusume Custom Tier List</title>
+    <link rel="stylesheet" href="/tierlist/css/ui.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">UMAZING!!!</div> <ul class="nav-links">
+            <li><a href="#tierlist-container">TierList</a></li> 
+            <li><a href="support_card_list.html">Support Card List</a></li>
+            <li><a href="Uma_List.html">Uma List</a></a></li> 
+            <li><a href="galeri.html">Galeri</a></li> </ul>
+    </nav>
+
+    <div class="banner-container">
+        <img src="/tierlist/html/banner.jpg" alt="Umamusume Banner" class="banner-image">
+    </div>
+
+    <div class="criteria-selectors" id="main-sort-selectors">
+    <div class="selector-label">Utama:</div>
+    <div class="criteria-button active" data-criteria="training">Training Easiness</div>
+    <div class="criteria-button" data-criteria="team">Team Trials</div>
+    <div class="criteria-button" data-criteria="champions">Champions Meeting</div>
+</div>
+
+<div class="criteria-selectors" id="sub-sort-distance">
+    <div class="selector-label">Distance:</div>
+    <div class="criteria-button active" data-criteria-filter="turf">Turf</div>
+    <div class="criteria-button" data-criteria-filter="dirt">Dirt</div>
+</div>
+
+<div class="criteria-selectors" id="sub-sort-strategy">
+    <div class="selector-label">Strategy:</div>
+    <div class="criteria-button active" data-criteria-filter="all_strategy">All</div>
+    <div class="criteria-button" data-criteria-filter="front_runner">Front Runner</div>
+    <div class="criteria-button" data-criteria-filter="pace_chaser">Pace Chaser</div>
+    <div class="criteria-button" data-criteria-filter="late_surger">Late Surger</div>
+    <div class="criteria-button" data-criteria-filter="end_closer">End Closer</div>
+</div>
+
+<div class="criteria-selectors" id="sub-sort-track">
+    <div class="selector-label">Track:</div>
+    <div class="criteria-button active" data-criteria-filter="all_track">All</div>
+    <div class="criteria-button" data-criteria-filter="sprint">Sprint</div>
+    <div class="criteria-button" data-criteria-filter="mile">Mile</div>
+    <div class="criteria-button" data-criteria-filter="medium">Medium</div>
+    <div class="criteria-button" data-criteria-filter="long">Long</div>
+</div>
+
+<div class="tier-column">
+    <div class="tier-row" id="tier-ss-row">
+        <div class="tier-label" style="background-color: #ff5757;">SS</div>
+        <div class="character-slot" id="slot-ss-sprint"></div>
+        <div class="character-slot" id="slot-ss-mile"></div>
+        <div class="character-slot" id="slot-ss-medium"></div>
+        <div class="character-slot" id="slot-ss-long"></div>
+    </div>
+
+    <div class="tier-row" id="tier-s-row">
+        <div class="tier-label" style="background-color: #ff9957;">S</div>
+        <div class="character-slot" id="slot-s-sprint"></div>
+        <div class="character-slot" id="slot-s-mile"></div>
+        <div class="character-slot" id="slot-s-medium"></div>
+        <div class="character-slot" id="slot-s-long"></div>
+    </div>
+
+    <div class="tier-row" id="tier-a-row">
+        <div class="tier-label" style="background-color: #ffc957;">A</div>
+        <div class="character-slot" id="slot-a-sprint"></div>
+        <div class="character-slot" id="slot-a-mile"></div>
+        <div class="character-slot" id="slot-a-medium"></div>
+        <div class="character-slot" id="slot-a-long"></div>
+    </div>
+
+    <div class="tier-row" id="tier-b-row">
+        <div class="tier-label" style="background-color: #a7ff57;">B</div>
+        <div class="character-slot" id="slot-b-sprint"></div>
+        <div class="character-slot" id="slot-b-mile"></div>
+        <div class="character-slot" id="slot-b-medium"></div>
+        <div class="character-slot" id="slot-b-long"></div>
+    </div>
+<div>
+
+    <script src="/tierlist/js/ux.js"></script>
+</body>
+</html>
